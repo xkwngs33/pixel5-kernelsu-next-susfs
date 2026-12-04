@@ -1,0 +1,8 @@
+# 工作产物（不进入版本库）
+factory_img/
+*.img
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
