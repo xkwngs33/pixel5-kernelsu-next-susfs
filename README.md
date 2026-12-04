@@ -130,9 +130,9 @@ Pixel 5 为 A/B 分区设备，另一槽位保留原系统，可作最终保险�
 ## 成果展示
 
 <p align="center">
-  <img src="./assets/kernel-version.png" alt="系统内核版本" width="280" />
+  <img src="./assets/kernel-version.jpg" alt="系统内核版本" width="280" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/ksu-next.png" alt="KernelSU Next 界面" width="280" />
+  <img src="./assets/ksu-next.jpg" alt="KernelSU Next 界面" width="280" />
 </p>
 
 ## 许可证与致谢
