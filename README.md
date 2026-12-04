@@ -125,7 +125,15 @@ Pixel 5 为 A/B 分区设备，另一槽位保留原系统，可作最终保险�
 ## 问题速查
 
 完整的问题记录（14 项，含机制分析）见配套博文：
-《Pixel 5 Android 14 内核编译与 KernelSU Next、SUSFS、WireGuard 移植记录》。
+[《Pixel 5 Android 14 内核编译与 KernelSU Next、SUSFS、WireGuard 移植记录》](https://blog.xkwngs.com/posts/pixel5-a14-kernel-kernelsu-next-susfs-wireguard/)。
+
+## 成果展示
+
+<p align="center">
+  <img src="./assets/kernel-version.png" alt="系统内核版本" width="280" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/ksu-next.png" alt="KernelSU Next 界面" width="280" />
+</p>
 
 ## 许可证与致谢
 
